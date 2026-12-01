@@ -4,8 +4,7 @@ import { DecenMindError, SDK_CODES } from "./errors.ts";
 
 /** A fresh random id (UUID shaped) for an idempotency key. */
 export function newId(): string {
-  const h = (n: number) => Array.from({ length: n }, () => Math.floor(Math.random() * 16).toString(16)).join("");
-  return `${h(8)}-${h(4)}-4${h(3)}-${"89ab"[Math.floor(Math.random() * 4)]}${h(3)}-${h(12)}`;
+  return globalThis.crypto.randomUUID();
 }
 
 export const API_BASE = "https://api.decenmind.ai/v3";

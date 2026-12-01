@@ -20,7 +20,7 @@ const patterns = [
   // models
   R`hunyuan`, R`tencent`, R`trellis`, R`flux`, R`tripo`, R`meshy`, R`rodin`, R`stable ?diffusion`, R`midjourney`,
   // crypto words
-  R`\bcoins?\b`, R`wallet`, R`blockchain`, R`\bmining\b`, R`web3`, R`\bNFT`, R`crypto`, R`solana`,
+  R`\bcoins?\b`, R`wallet`, R`blockchain`, R`\bmining\b`, R`web3`, R`\bNFT`, R`crypto(?!\.randomUUID)`, R`solana`,
   // money numbers
   R`\d\s*%(?![0-9A-F]{2})`, R`\bpercent`, R`\brate\b`, R`exchange`, R`\busd\b`, R`\$\d`,
   // people
