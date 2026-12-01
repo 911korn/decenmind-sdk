@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decenmind"
+version = "0.1.0"
+description = "Client of the DecenMind 3D task API: an image in, a checked GLB model out. Sync and async, typed, no dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "DecenMind", email = "noreply@decenmind.ai" }]
+keywords = ["3d", "glb", "gltf", "image-to-3d"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Multimedia :: Graphics :: 3D Modeling",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://decenmind.ai"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+decenmind = ["py.typed"]
+
+[tool.mypy]
+strict = true
+files = ["src/decenmind"]

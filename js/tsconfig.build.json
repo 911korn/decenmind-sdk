@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "noEmit": false, "allowImportingTsExtensions": false, "rewriteRelativeImportExtensions": true, "target": "ES2022", "lib": ["ES2023", "DOM"], "declaration": true, "rootDir": "src", "outDir": "dist" },
+  "include": ["src"]
+}
